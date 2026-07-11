@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Amer | PHP Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    <div id="particles-js"></div>
+    <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="ar">عربي</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo"><span class="logo-icon">م.ع</span></a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" data-i18n="nav.home">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav.about">من أنا</a></li>
+                <li><a href="#skills" class="nav-link" data-i18n="nav.skills">المهارات</a></li>
+                <li><a href="#projects" class="nav-link" data-i18n="nav.projects">المشاريع</a></li>
+                <li><a href="#experience" class="nav-link" data-i18n="nav.experience">الخبرة</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">تواصل</a></li>
+            </ul>
+            <div class="nav-toggle"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+   <!-- head -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge"><span class="pulse"></span><span data-i18n="hero.available">متاح للعمل</span></div>
+            <h1 class="hero-title"><span data-i18n="hero.name">محمد عامر</span><span class="typed-text"></span></h1>
+            <p class="hero-subtitle" data-i18n="hero.subtitle">مطور PHP متحمس لبناء حلول ويب مبتكرة | متخصص في Laravel وتطوير APIs</p>
+            <div class="hero-stats">
+                <div class="stat-item"><span class="stat-number" data-count="1">0</span><span class="stat-label" data-i18n="hero.exp">سنة خبرة</span></div>
+                <div class="stat-item"><span class="stat-number" data-count="6">0</span>+<span class="stat-label" data-i18n="hero.projects">مشروع</span></div>
+                <div class="stat-item"><span class="stat-number" data-count="1">0</span><span class="stat-label" data-i18n="hero.training">تدريب</span></div>
+            </div>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary"><span data-i18n="hero.contact">تواصل معي</span><i class="fas fa-paper-plane"></i></a>
+                <a href="#projects" class="btn btn-secondary"><span data-i18n="hero.works">شاهد أعمالي</span><i class="fas fa-briefcase"></i></a>
+            </div>
+            <div class="hero-social">
+                <a href="https://github.com/mhmed-amer" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/mohamed-amer-503099309" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.facebook.com/mohamed.a.amer.276869/" class="social-link"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="floating-card card-1"><i class="fab fa-php"></i><span>PHP</span></div>
+            <div class="floating-card card-2"><i class="fas fa-cog"></i><span>Laravel</span></div>
+            <div class="floating-card card-3"><i class="fas fa-database"></i><span>MySQL</span></div>
+            <div class="code-window">
+                <div class="window-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span><span class="window-title">developer.php</span></div>
+                <pre class="code-content"><code><span class="comment">// مرحباً، أنا محمد عامر</span>
+<span class="keyword">class</span> <span class="class-name">Developer</span> {
+    <span class="keyword">public</span> <span class="variable">$name</span> = <span class="string">"محمد عامر"</span>;
+    <span class="keyword">public</span> <span class="variable">$role</span> = <span class="string">"Backend Developer"</span>;
+    <span class="keyword">public</span> <span class="variable">$location</span> = <span class="string">"البحيره، مصر"</span>;
+}</code></pre>
+            </div>
+        </div>
+
+
+    </section>
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header"><span class="section-tag" data-i18n="about.tag">تعرف علي</span><h2 class="section-title" data-i18n="about.title">من أنا؟</h2></div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-img-wrapper">
+                        <div class="about-img">
+                            <img src="profile.jpg" alt="Mohamed Amer" class="about-img-photo">
+                        </div>
+                        <div class="experience-badge"><span>1+</span><span data-i18n="about.year">سنة</span></div>
+                    </div>
+                    <div class="about-decoration"></div>
+                </div>
+                <div class="about-text">
+                    <h3 data-i18n="about.subtitle">مطور PHP شغوف بالتقنية</h3>
+                    <p data-i18n="about.desc1">أنا مطور PHP مبتدئ لكنني أتعلم بسرعة وأطور مهاراتي باستمرار. لدي شغف ببناء تطبيقات ويب عملية وفعالة.</p>
+                    <p data-i18n="about.desc2">خلال تدريبي في Creative بطنطا ومركز حقوق طنطا، اكتسبت خبرة عملية في تطوير التطبيقات باستخدام Laravel وبناء APIs.</p>
+                    <div class="about-info">
+                        <div class="info-item"><i class="fas fa-map-marker-alt"></i><span data-i18n="about.location"> البحيره، مصر</span></div>
+                        <div class="info-item"><i class="fas fa-graduation-cap"></i><span data-i18n="about.education">حقوق طنطا</span></div>
+                        <div class="info-item"><i class="fas fa-building"></i><span data-i18n="about.training">Creative - طنطا</span></div>
+                    </div>
+                    <a href="cv.pdf" class="btn btn-primary"><span data-i18n="about.cv">حمّل السيرة الذاتية</span><i class="fas fa-download"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header"><span class="section-tag" data-i18n="skills.tag">قدراتي</span><h2 class="section-title" data-i18n="skills.title">المهارات التقنية</h2></div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="category-header"><i class="fab fa-php"></i><h3>Backend</h3></div>
+                    <div class="skill-bars">
+                        <div class="skill-bar"><div class="skill-info"><span>PHP</span><span>85%</span></div><div class="progress-bar"><div class="progress" data-width="85"></div></div></div>
+                        <div class="skill-bar"><div class="skill-info"><span>Laravel</span><span>80%</span></div><div class="progress-bar"><div class="progress" data-width="80"></div></div></div>
+                        <div class="skill-bar"><div class="skill-info"><span>MySQL</span><span>75%</span></div><div class="progress-bar"><div class="progress" data-width="75"></div></div></div>
+                        <div class="skill-bar"><div class="skill-info"><span>REST APIs</span><span>70%</span></div><div class="progress-bar"><div class="progress" data-width="70"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header"><i class="fas fa-laptop-code"></i><h3>Frontend Basics</h3></div>
+                    <div class="skill-bars">
+                        <div class="skill-bar"><div class="skill-info"><span>HTML/CSS</span><span>80%</span></div><div class="progress-bar"><div class="progress" data-width="80"></div></div></div>
+                        <div class="skill-bar"><div class="skill-info"><span>JavaScript</span><span>65%</span></div><div class="progress-bar"><div class="progress" data-width="65"></div></div></div>
+                        <div class="skill-bar"><div class="skill-info"><span>Bootstrap</span><span>75%</span></div><div class="progress-bar"><div class="progress" data-width="75"></div></div></div>
+                        <div class="skill-bar"><div class="skill-info"><span>jQuery</span><span>70%</span></div><div class="progress-bar"><div class="progress" data-width="70"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header"><i class="fas fa-tools"></i><h3>أدوات</h3></div>
+                    <div class="skill-bars">
+                        <div class="skill-bar"><div class="skill-info"><span>Git/GitHub</span><span>75%</span></div><div class="progress-bar"><div class="progress" data-width="75"></div></div></div>
+                        <div class="skill-bar"><div class="skill-info"><span>Composer</span><span>70%</span></div><div class="progress-bar"><div class="progress" data-width="70"></div></div></div>
+                        <div class="skill-bar"><div class="skill-info"><span>VS Code</span><span>85%</span></div><div class="progress-bar"><div class="progress" data-width="85"></div></div></div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <div class="category-header"><i class="fas fa-cogs"></i><h3>مفاهيم</h3></div>
+                    <div class="skill-bars">
+                        <div class="skill-bar"><div class="skill-info"><span>OOP</span><span>75%</span></div><div class="progress-bar"><div class="progress" data-width="75"></div></div></div>
+                        <div class="skill-bar"><div class="skill-info"><span>MVC</span><span>80%</span></div><div class="progress-bar"><div class="progress" data-width="80"></div></div></div>
+                        <div class="skill-bar"><div class="skill-info"><span>API Design</span><span>65%</span></div><div class="progress-bar"><div class="progress" data-width="65"></div></div></div>
+                    </div>
+                </div>
+            </div>
+            <div class="tech-stack">
+                <div class="tech-item"><i class="fab fa-php"></i><span>PHP</span></div>
+                <div class="tech-item"><i class="fas fa-cog"></i><span>Laravel</span></div>
+                <div class="tech-item"><i class="fas fa-database"></i><span>MySQL</span></div>
+                <div class="tech-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+                <div class="tech-item"><i class="fab fa-html5"></i><span>HTML5</span></div>
+                <div class="tech-item"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+                <div class="tech-item"><i class="fab fa-git-alt"></i><span>Git</span></div>
+                <div class="tech-item"><i class="fabfa-bootstrap"></i><span>Bootstrap</span></div>
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header"><span class="section-tag" data-i18n="projects.tag">أعمالي</span><h2 class="section-title" data-i18n="projects.title">مشاريعي</h2></div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image"><i class="fas fa-store"></i><div class="project-overlay"><a href="#" class="project-link"><i class="fab fa-github"></i></a><a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a></div></div>
+                    <div class="project-content">
+                        <span class="project-category">متجر إلكتروني</span>
+                        <h3 data-i18n="projects.proj1.title">نظام إدارة المنتجات</h3>
+                        <p data-i18n="projects.proj1.desc">نظام متكامل لإدارة المنتجات والأقسام مع لوحة تحكم</p>
+                        <div class="project-tags"><span>Laravel</span><span>MySQL</span><span>Bootstrap</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"><i class="fas fa-clipboard-list"></i><div class="project-overlay"><a href="#" class="project-link"><i class="fab fa-github"></i></a><a href=" https://mhmed-amer.github.io/curds/" class="project-link"><i class="fas fa-external-link-alt"></i></a></div></div>
+                    <div class="project-content">
+                        <span class="project-category">إدارة مهام</span>
+                        <h3 data-i18n="projects.proj2.title">نظام إدارة المهام</h3>
+                        <p data-i18n="projects.proj2.desc">تطبيق لإدارة المهام اليومية مع نظام تسجيل دخول</p>
+                        <div class="project-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"><i class="fas fa-mountain"></i><div class="project-overlay"><a href="#" class="project-link"><i class="fab fa-github"></i></a><a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a></div></div>
+                    <div class="project-content">
+                        <span class="project-category">سياحي</span>
+                        <h3 data-i18n="projects.proj3.title">نظام السياحة</h3>
+                        <p data-i18n="projects.proj3.desc">نظام لعرض أماكن السياحة والخدمات المتاحة</p>
+                        <div class="project-tags"><span>PHP</span><span>MySQL</span><span>AdminLTE</span></div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"><i class="fas fa-file-alt"></i><div class="project-overlay"><a href="#" class="project-link"><i class="fab fa-github"></i></a><a href="#" class="project-link"><i class="fas fa-external-link-alt"></i></a></div></div>
+                    <div class="project-content">
+                        <span class="project-category">مدونة</span>
+                        <h3 data-i18n="projects.proj4.title">مدونة شخصية</h3>
+                        <p data-i18n="projects.proj4.desc">منصة تدوين بسيطة مع نظام التعليقات</p>
+                        <div class="project-tags"><span>PHP</span><span>JS</span><span>CSS</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header"><span class="section-tag" data-i18n="exp.tag">مسيرتي</span><h2 class="section-title" data-i18n="exp.title">التدريب والخبرة</h2></div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header"><span class="timeline-date">2025 -2026</span><span class="timeline-type" data-i18n="exp.training">تدريب</span></div>
+                        <h3>مركز Creative للتدريب</h3>
+                        <h4>طنطا، الغربية</h4>
+                        <p data-i18n="exp.train1.desc">تدريب عملي على تطوير تطبيقات الويب باستخدام Laravel و PHP، وتنفيذ مشاريع حقيقية</p>
+                        <div class="timeline-tags"><span>Laravel</span><span>PHP</span><span>MySQL</span></div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header"><span class="timeline-date">2024 - 2025</span><span class="timeline-type">دراسة ذاتية</span></div>
+                        <h3>تعلم ذاتي متقدم</h3>
+                        <h4>Online Courses & Projects</h4>
+                        <p data-i18n="exp.self.desc">دراسة مكثفة لـ PHP و Laravel من خلال كورسات أونلاين وتنفيذ مشاريع تطبيقية</p>
+                        <div class="timeline-tags"><span>PHP</span><span>Laravel</span><span>Git</span></div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header"><span class="timeline-date">2023 - 2024</span><span class="timeline-type">أساسيات</span></div>
+                        <h3>أساسيات البرمجة</h3>
+                        <h4>HTML, CSS, JavaScript, PHP</h4>
+                        <p data-i18n="exp.basics.desc">تعلم أساسيات تطوير الويب من الصفر وبناء المواقع البسيطة</p>
+                        <div class="timeline-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header"><span class="section-tag" data-i18n="contact.tag">تواصل</span><h2 class="section-title" data-i18n="contact.title">هل لديك مشروع؟</h2></div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-i18n="contact.subtitle">لنعمل معاً</h3>
+                    <p data-i18n="contact.desc">أنا متاح للعمل على مشاريع جديدة. لا تتردد في التواصل معي!</p>
+                    <div class="contact-items">
+                        <div class="contact-item"><div class="contact-icon"><i class="fas fa-envelope"></i></div><div class="contact-details"><span>Email</span><a href="mailto:mohamed.amer@email.com">mohamedadelsedky@gmail.com</a></div></div>
+                        <div class="contact-item"><div class="contact-icon"><i class="fas fa-phone"></i></div><div class="contact-details"><span data-i18n="contact.phone">الهاتف</span><a href="tel:+20xxxxxxxxxx">+20 1208248081</a></div></div>
+                        <div class="contact-item"><div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div><div class="contact-details"><span data-i18n="contact.location">الموقع</span><span data-i18n="contact.city">البحيره، مصر</span></div></div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="https://github.com/mhmed-amer" class="social-btn"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/mohamed-amer-503099309" class="social-btn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.facebook.com/mohamed.a.amer.276869/" class="social-btn"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <form  action="https://formsubmit.co/mohamedadelsedky@gmail.com" method="POST" class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group"><input type="text" id="name" required><label for="name" data-i18n="form.name">الاسم</label></div>
+                        <div class="form-group"><input type="email" id="email" required><label for="email" data-i18n="form.email">البريد الإلكتروني</label></div>
+                    </div>
+                    <div class="form-group"><input type="text" id="subject" required><label for="subject" data-i18n="form.subject">الموضوع</label></div>
+                    <div class="form-group"><textarea id="message" rows="5" required></textarea><label for="message" data-i18n="form.message">رسالتك</label></div>
+                    <button type="submit" class="btn btn-primary btn-full"><span data-i18n="form.send">إرسال الرسالة</span><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand"><span class="logo-text">م.ع</span><span class="logo-full">Mohamed Amer</span><p data-i18n="footer.desc">مطور PHP شغوف بتحويل الأفكار إلى مواقع حقيقية</p></div>
+            <div class="footer-links"><h4>روابط سريعة</h4><ul><li><a href="#home" data-i18n="nav.home">الرئيسية</a></li><li><a href="#about" data-i18n="nav.about">من أنا</a></li><li><a href="#skills" data-i18n="nav.skills">المهارات</a></li><li><a href="#projects" data-i18n="nav.projects">المشاريع</a></li></ul></div>
+            <div class="footer-links"><h4 data-i18n="footer.follow">تابعني</h4><div class="footer-social"><a href="https://github.com/mhmed-amer" target="_blank"><i class="fab fa-github"></i></a><a href="https://www.linkedin.com/in/mohamed-amer-503099309" target="_blank"><i class="fab fa-linkedin"></i></a><a href="https://www.facebook.com/mohamed.a.amer.276869/" target="_blank"><i class="fab fa-facebook"></i></a></div></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 <span data-i18n="footer.name">محمد عامر</span>. <span data-i18n="footer.rights">جميع الحقوق محفوظة</span></p></div>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
